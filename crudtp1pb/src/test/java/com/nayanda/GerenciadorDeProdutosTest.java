@@ -83,7 +83,7 @@ class GerenciadorDeProdutosTest {
         assertEquals("Erro: Produto com ID 999 não encontrado.", exception.getMessage());
     }
 
-    // TESTE CORRIGIDO E SEPARADO
+
     @Test
     void testAtualizarProdutoComNomeVazio() {
         Produto produto = gerenciador.adicionar("Produto para atualizar", 100.0);
@@ -93,7 +93,7 @@ class GerenciadorDeProdutosTest {
         assertEquals("Nome do produto não pode ser vazio.", exceptionNomeVazio.getMessage());
     }
 
-    // NOVO TESTE SEPARADO
+    
     @Test
     void testAtualizarProdutoComPrecoNegativo() {
         Produto produto = gerenciador.adicionar("Produto para atualizar", 100.0);
